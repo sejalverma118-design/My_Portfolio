@@ -1,0 +1,152 @@
+/* ===== General Styling ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    
+    /* Soft pink + cherry gradient background */
+    background: linear-gradient(135deg, #ffe6ec, #ffccd5, #fff0f5);
+}
+
+/* ===== Header ===== */
+
+header {
+    background: linear-gradient(to right, #8B0000, #ff99aa, #B22222);
+    color: white;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+}
+
+#heading {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+/* ===== Navigation ===== */
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe6ec;
+    text-shadow: 0 0 8px #ffccd5; /* soft pink glow */
+}
+
+/* ===== General Styling ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+    background: linear-gradient(to right, #dff5e1, #f0fff0);
+}
+
+/* ===== Header ===== */
+
+header {
+    background: linear-gradient(to right, #2f4f2f, #556b2f, #2f4f2f);
+    color: white;
+    padding: 20px;
+}
+
+/* Heading ID */
+#heading {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* ===== Navigation ===== */
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #f0fff0;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #c5e1a5;
+}
+
+nav a:active {
+    color: #ffffff;
+}
+
+/* ===== Section Styling ===== */
+
+section {
+    background-color: #f5fff5;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 100, 0, 0.2);
+}
+
+/* ===== Table Styling ===== */
+
+table {
+    margin: 20px auto;   /* centers table */
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px 15px;
+    border: 1px solid #2f4f2f;
+}
+
+th {
+    background-color: #556b2f;
+    color: white;
+}
+
+/* ===== Form Styling ===== */
+
+input, textarea {
+    padding: 8px;
+    width: 220px;
+    border-radius: 5px;
+    border: 1px solid #556b2f;
+}
+
+input[type="submit"] {
+    background-color: #2f4f2f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #556b2f;
+}
+
+/* ===== Footer ===== */
+
+footer {
+    background: linear-gradient(to right, #2f4f2f, #556b2f, #2f4f2f);
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
